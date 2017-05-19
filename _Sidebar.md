@@ -1,0 +1,1 @@
+<a href="https://github.com/Ad5001/BetterGen/releases/latest">Download</a>
